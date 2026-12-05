@@ -1,0 +1,21 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.pdb
+*.mdb
+*.user
+
+# Local settings / logs
+*.xml
+output_log.txt
+
+# Editors & OS
+.vs/
+.vscode/
+.idea/
+*.suo
+*.sln.docstates
+.DS_Store
+Thumbs.db
+Desktop.ini
